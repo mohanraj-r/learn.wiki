@@ -6,7 +6,7 @@ Videos
   * [Software Architecture Fundamentals Understanding the Basics](https://www.safaribooksonline.com/library/view/software-architecture-fundamentals/9781491901144/)
 * [Clean Coder (Clean Coders Video Series)](https://www.safaribooksonline.com/library/view/clean-coder-clean/9780134843803/)
 * [Clean Code](https://www.safaribooksonline.com/library/view/clean-code/9780134661742/)
-* [Algorithms: 24-part Lecture Series](https://www.safaribooksonline.com/library/view/algorithms-24-part-lecture/9780134384528/)p
+* [Algorithms: 24-part Lecture Series](https://www.safaribooksonline.com/library/view/algorithms-24-part-lecture/9780134384528/)
 
 Books
 -----
