@@ -14,3 +14,6 @@
 
 ### D3.js
 * [An Introduction to d3.js: From Scattered to Scatterplot [Video]](https://www.safaribooksonline.com/library/view/an-introduction-to/9781491906323/)
+
+## Career
+* [Soft Skills: The software developer's life manual](https://www.safaribooksonline.com/library/view/soft-skills-the/9781617292392/)
