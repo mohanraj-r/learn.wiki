@@ -2,6 +2,7 @@
 
 ## Architecture
 * [Simple Made Easy](https://www.infoq.com/presentations/Simple-Made-Easy)
+* [Clean Code series](https://www.safaribooksonline.com/search/?query=Robert%20C.%20Martin&extended_publisher_data=true&highlight=true&is_academic_institution_account=false&source=user&include_assessments=false&include_case_studies=true&include_courses=true&include_orioles=true&include_playlists=true&formats=video&sort=report_score&field=authors)
 
 ## Go
 * [Ultimate Go Programming](https://www.safaribooksonline.com/library/view/ultimate-go-programming/9780134757476)
