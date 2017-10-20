@@ -9,6 +9,7 @@
 * [Domain-Driven Design Distilled](https://www.safaribooksonline.com/library/view/domain-driven-design-distilled/9780134593449/)
 
 ## Go
+* [The Go Programming Language](https://www.safaribooksonline.com/library/view/the-go-programming/9780134190570/)
 * [Ultimate Go Programming](https://www.safaribooksonline.com/library/view/ultimate-go-programming/9780134757476)
 
 ## Frontend dev
@@ -17,6 +18,9 @@
 * :mortar_board: [freeCodeCamp](https://www.freecodecamp.org/challenges/)
 * [Beginning Programming with JavaScript [Video]](https://www.safaribooksonline.com/library/view/beginning-programming-with/9781491917824/)
 * [Building Web Apps with jQuery,JavaScript and Bootstrap [Video]](https://www.safaribooksonline.com/library/view/building-web-apps/9781786465979/)
+
+### React
+* [React Quickly: Painless web apps with React, JSX, Redux, and GraphQL](https://www.safaribooksonline.com/library/view/react-quickly-painless/9781617293344/)
 
 ### D3.js
 * [An Introduction to d3.js: From Scattered to Scatterplot [Video]](https://www.safaribooksonline.com/library/view/an-introduction-to/9781491906323/)
