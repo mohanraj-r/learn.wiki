@@ -16,11 +16,12 @@
 
 ### Javascript
 * :mortar_board: [freeCodeCamp](https://www.freecodecamp.org/challenges/)
-* [Beginning Programming with JavaScript [Video]](https://www.safaribooksonline.com/library/view/beginning-programming-with/9781491917824/)
-* [Building Web Apps with jQuery,JavaScript and Bootstrap [Video]](https://www.safaribooksonline.com/library/view/building-web-apps/9781786465979/)
+* :star: [Javascript 30 days](https://courses.wesbos.com/account/access/5a2ae841ca07e91552c47db7)
+* :star: [JavaScript: Understanding the Weird Parts | Udemy](https://www.udemy.com/understand-javascript/learn/v4/overview)
 
 ### React
 * [React Quickly: Painless web apps with React, JSX, Redux, and GraphQL](https://www.safaribooksonline.com/library/view/react-quickly-painless/9781617293344/)
+* [Learning React, 1st Edition](https://www.safaribooksonline.com/library/view/learning-react-1st/9781491954614/)
 
 ### D3.js
 * [An Introduction to d3.js: From Scattered to Scatterplot [Video]](https://www.safaribooksonline.com/library/view/an-introduction-to/9781491906323/)
