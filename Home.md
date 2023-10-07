@@ -1,4 +1,7 @@
-# In Progress
+# Resources
+
+## Collections
+* [Addison-Wesley Professional publications](https://learning.oreilly.com/publisher/addison-wesley-professional/?page=1&sort=popularity)
 
 ## Architecture
 * [Simple Made Easy](https://www.infoq.com/presentations/Simple-Made-Easy)
